@@ -21,7 +21,7 @@ Detailed docs is available below
 
 <hr>
 
-## Project Folders
+## Project Parent Folders
 
 ### .github  
 This is a conventional folder used to place GitHub related stuff inside it.  
@@ -29,11 +29,11 @@ The folder contains Markdown files, Issues templates, and a workflows folder for
 
 ### backend
 This folder contains all the backend files i.e. the **Django project**.  
-We have a separate section dedicated to it's detailed documentation over [here](https://github.com/anubhav06/eatit/wiki/Documentation)
+We have a separate section dedicated to `backend's` detailed documentation over [here](https://github.com/anubhav06/eatit/wiki/Documentation----Backend)
 
 ### frontend
 This folder contains all the frontend files i.e. the **React JS project**.  
-We have a separate section dedicated to it's detailed documentation over [here](https://github.com/anubhav06/eatit/wiki/Documentation)
+We have a separate section dedicated to `frontend's` detailed documentation over [here](https://github.com/anubhav06/eatit/wiki/Documentation----Frontend)
 
 
 
