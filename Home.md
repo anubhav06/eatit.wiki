@@ -10,9 +10,9 @@
 Refer [here](https://github.com/anubhav06/eatit#installation-%EF%B8%8F) for the installation instructions
 
 ## Documentation
-We have a detailed documentation of the project over [here](https://github.com/anubhav06/eatit/wiki/Documentation)
+We have a detailed documentation of the project available [here](https://github.com/anubhav06/eatit/wiki/Documentation)
 
 ## Help out!
-Want to contribute? Check out our Contribution Guidelines and start hacking away!  
+Want to contribute? Check out our [Contribution Guidelines](https://github.com/anubhav06/eatit/blob/main/.github/CONTRIBUTING.md) and start hacking away!  
 You can find any of the existing issues over [here](https://github.com/anubhav06/eatit/issues)
 
