@@ -51,3 +51,35 @@ The project structure for the Django App (backend) is shown below:
     ├── Procfile                      # For Heroku deployment
     └── requirements.txt              # Contains all the dependencies
 
+
+
+***
+
+
+This Django Project has 2 apps, namely `eatit` and `restaurants`.  
+The `eatit` app is responsible for the end users, the one's who browse through the food items, and purchase them.  
+The `restaurants` app is responsible for the restaurant owners, the one's who partner with us, and list their food items on our platforms, and receive payments on selling them.
+
+## 1. `eatit`
+
+You will notice that there is a new folder called `api` in addition to the standard Django's App files.  
+This folder is responsible for all the API endpoints.
+
+**urls.py -** This file defines all the API endpoints for the "eatit" app  
+**views.py -** This file specifies the view functions for the corresponding URL routes  
+**serializers.py -** This file contains classes to serialize the current data in Python objects into JSON objects 
+
+### Overall Working
+DRF is used in the backend while User authentication is done using JWT. Various API endpoints are defined in the `url.py` file, whereas the corresponding view functions are available in the `views.py` file. View functions perform the required backend operations and then return the data to the frontend in a JSON format. The data conversion, from Python objects to JSON objects, is done using serializers available in `serializers.py` file
+
+## 2. `restaurants`
+
+You will notice that there is a new folder called `api` in addition to the standard Django's App files.  
+This folder is responsible for all the API endpoints.
+
+**urls.py -** This file defines all the API endpoints for the "restaurants" app  
+**views.py -** This file specifies the view functions for the corresponding URL routes  
+**serializers.py -** This file contains classes to serialize the current data in Python objects into JSON objects 
+
+### Overall Working
+DRF is used in the backend while User authentication is done using JWT. Various API endpoints are defined in the `url.py` file, whereas the corresponding view functions are available in the `views.py` file. View functions perform the required backend operations and then return the data to the frontend in a JSON format. The data conversion, from Python objects to JSON objects, is done using serializers available in `serializers.py` file
